@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="FinanceTracker.Console/FinanceTracker.Console.csproj" />
+  <Project Path="FinanceTracker.Core/FinanceTracker.Core.csproj" />
+  <Project Path="FinanceTracker.Data/FinanceTracker.Data.csproj" />
+  <Project Path="FinanceTracker.Service/FinanceTracker.Service.csproj" />
+</Solution>
